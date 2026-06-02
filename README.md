@@ -10,6 +10,8 @@ A tiny GitHub Pages site for a QR-code greeting card with a custom audio player.
 - `assets/greeting.m4a`: original recording
 - `assets/greeting.mp3`: browser-friendly fallback
 - `assets/us-placeholder.svg`: temporary center image
+- `assets/qr-code.png`: QR code pointing to the live site
+- `generate_qr.swift`: local macOS script to regenerate the QR code
 
 ## Replace The Photo
 
@@ -39,4 +41,10 @@ Expected URL format:
 
 ## QR Code
 
-Once the final Pages URL exists, generate a QR code that points to the page URL, not the raw audio file and not the GitHub repo page.
+The generated QR code lives at `assets/qr-code.png`.
+
+If the Pages URL ever changes, regenerate it with:
+
+```bash
+swift /Users/adi.levi/Documents/wedding/generate_qr.swift
+```
