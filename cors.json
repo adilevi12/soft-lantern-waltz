@@ -1,0 +1,12 @@
+[
+  {
+    "origin": [
+      "https://soft-lantern-waltz.web.app",
+      "https://soft-lantern-waltz.firebaseapp.com"
+    ],
+    "method": [
+      "GET"
+    ],
+    "maxAgeSeconds": 3600
+  }
+]

@@ -2,8 +2,15 @@ import Foundation
 import CoreImage
 import AppKit
 
-let pageURL = "https://adilevi12.github.io/soft-lantern-waltz/"
-let outputURL = URL(fileURLWithPath: "/Users/adi.levi/Documents/wedding/assets/qr-code.png")
+let arguments = CommandLine.arguments
+let pageURL = arguments.count > 1
+  ? arguments[1]
+  : "https://adilevi12.github.io/soft-lantern-waltz/"
+let outputURL = URL(
+  fileURLWithPath: arguments.count > 2
+    ? arguments[2]
+    : "/Users/adi.levi/Documents/wedding/assets/qr-code.png"
+)
 
 let data = Data(pageURL.utf8)
 guard let filter = CIFilter(name: "CIQRCodeGenerator") else {

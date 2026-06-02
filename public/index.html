@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For My Love</title>
+    <meta
+      name="description"
+      content="A private voice note wrapped in a romantic spinning-record experience."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-auth-state="booting">
+    <main class="page-shell">
+      <section class="player-card" aria-label="Private greeting card audio player">
+        <div class="status-row">
+          <p class="eyebrow">Made with love</p>
+          <span class="state-pill" id="statePill">Checking access</span>
+        </div>
+
+        <h1>Press Play, Habibti</h1>
+        <p class="intro" id="introText">
+          This page is holding a private message. Sign in with the right Google
+          account to unlock the real photo and recording.
+        </p>
+
+        <div class="record-scene">
+          <div class="record-shadow" aria-hidden="true"></div>
+          <div class="record" id="record">
+            <div class="record-rings" aria-hidden="true"></div>
+            <div class="record-label">
+              <img
+                id="coverImage"
+                src="assets/us-placeholder.svg"
+                alt="Romantic record center artwork"
+              />
+            </div>
+            <div class="record-shine" aria-hidden="true"></div>
+          </div>
+          <div class="record-lock" id="recordLock" aria-hidden="true">
+            <span>Private</span>
+          </div>
+        </div>
+
+        <div class="auth-panel" id="authPanel">
+          <p class="auth-copy" id="authMessage">
+            Loading Firebase configuration…
+          </p>
+          <div class="auth-actions">
+            <button class="secondary-button" id="signInButton" type="button">
+              Sign in with Google
+            </button>
+            <button class="ghost-button" id="signOutButton" type="button" hidden>
+              Sign out
+            </button>
+          </div>
+          <p class="auth-detail" id="authDetail">
+            Allowed accounts: adilevi121197@gmail.com and
+            netanelshlomi@gmail.com
+          </p>
+        </div>
+
+        <div class="controls">
+          <button
+            class="play-button"
+            id="playButton"
+            type="button"
+            aria-label="Play recording"
+            disabled
+          >
+            <span class="play-icon" id="playIcon" aria-hidden="true"></span>
+            <span class="button-text" id="buttonText">Unlock to play</span>
+          </button>
+
+          <div class="timeline-wrap">
+            <label class="sr-only" for="progress">Audio progress</label>
+            <input
+              id="progress"
+              class="progress"
+              type="range"
+              min="0"
+              max="100"
+              value="0"
+              step="0.1"
+              disabled
+            />
+            <div class="time-row" aria-live="polite">
+              <span id="currentTime">0:00</span>
+              <span id="duration">Locked</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="footer-note" id="footerNote">
+          The public page is only the shell. The actual recording and personal
+          photo load only after an allowed Google account signs in.
+        </p>
+
+        <audio id="audio" preload="metadata"></audio>
+      </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
