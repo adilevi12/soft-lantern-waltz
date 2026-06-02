@@ -1,0 +1,15 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="400" r="320" fill="rgba(255,255,255,0.48)"/>
+  <circle cx="400" cy="400" r="290" stroke="rgba(255,255,255,0.75)" stroke-width="3"/>
+  <path d="M399.5 243C448.1 190.4 536.5 202.7 568.7 266.2C600.9 329.8 573.2 408.8 399.5 540C225.8 408.8 198.1 329.8 230.3 266.2C262.5 202.7 350.9 190.4 399.5 243Z" fill="#B34D64"/>
+  <circle cx="400" cy="400" r="123" fill="#F9E6DB"/>
+  <text x="400" y="383" text-anchor="middle" fill="#7A3439" font-family="'Palatino Linotype', Georgia, serif" font-size="46" letter-spacing="10">YOU</text>
+  <text x="400" y="448" text-anchor="middle" fill="#7A3439" font-family="'Palatino Linotype', Georgia, serif" font-size="30" letter-spacing="5">+ ME</text>
+  <defs>
+    <linearGradient id="bg" x1="90" y1="80" x2="692" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDE7D7"/>
+      <stop offset="1" stop-color="#F4C8C0"/>
+    </linearGradient>
+  </defs>
+</svg>

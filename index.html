@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For My Love</title>
+    <meta
+      name="description"
+      content="A little voice note wrapped in a spinning vinyl record."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="player-card" aria-label="Greeting card audio player">
+        <p class="eyebrow">Made with love</p>
+        <h1>Press Play, Habibti</h1>
+        <p class="intro">
+          I wanted this card to hold my voice too. Whenever you scan this, you
+          get a little piece of me.
+        </p>
+
+        <div class="record-scene">
+          <div class="record-shadow" aria-hidden="true"></div>
+          <div class="record" id="record">
+            <div class="record-rings" aria-hidden="true"></div>
+            <div class="record-label">
+              <img
+                src="assets/us-placeholder.svg"
+                alt="Placeholder photo to replace with your picture together"
+              />
+            </div>
+            <div class="record-shine" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button
+            class="play-button"
+            id="playButton"
+            type="button"
+            aria-label="Play recording"
+          >
+            <span class="play-icon" id="playIcon" aria-hidden="true"></span>
+            <span class="button-text" id="buttonText">Play our message</span>
+          </button>
+
+          <div class="timeline-wrap">
+            <label class="sr-only" for="progress">Audio progress</label>
+            <input
+              id="progress"
+              class="progress"
+              type="range"
+              min="0"
+              max="100"
+              value="0"
+              step="0.1"
+            />
+            <div class="time-row" aria-live="polite">
+              <span id="currentTime">0:00</span>
+              <span id="duration">4:08</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="footer-note">
+          Tip: replace <code>assets/us-placeholder.svg</code> with your own
+          photo and update the image path in <code>index.html</code>.
+        </p>
+
+        <audio id="audio" preload="metadata">
+          <source src="assets/greeting.mp3" type="audio/mpeg" />
+          <source src="assets/greeting.m4a" type="audio/mp4" />
+          Your browser does not support the audio element.
+        </audio>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
